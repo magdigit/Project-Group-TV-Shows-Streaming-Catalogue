@@ -30,11 +30,3 @@ The notebook follows the supplied brief:
 - A 40-show sample for the dendrogram
 
 The notebook prints `results_1`, `results_2`, `results_3`, and `results_4`.
-
-## Important academic note
-
-The assignment brief says that the code, numbers, and written answers must be the student's own work. Review the notebook, verify the outputs, and rewrite the answer drafts in your own words before submitting. The formal assignment deliverable specified in the brief is one fully executed `.ipynb` notebook with all outputs visible.
-
-## Dataset redistribution
-
-Do not upload or redistribute the CSV publicly unless the institute confirms that its licence/terms permit this. A statement that a dataset is a public catalogue snapshot is not, by itself, explicit permission to republish the file.
